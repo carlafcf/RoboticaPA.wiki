@@ -1,8 +1,8 @@
 ### Criação do ambiente virtual
 
-`conda create -n AgroFamiliar django`
+`conda create -n RoboticaPA django`
 
-`conda activate AgroFamiliar`
+`conda activate RoboticaPA`
 
 ### Criação de projetos e aplicações
 
