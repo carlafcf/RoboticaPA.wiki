@@ -29,7 +29,10 @@ Para isso, siga os seguintes passos:
 1. Garanta que você está na branch MASTER. Se não estiver, faça `git checkout master`
 2. Garanta que a ramificação receptora e a que será mesclada estão em sua versão mais atual: `git fetch` e em seguida `git pull`
 3. `git merge nome_branch_que_sera_unida`
-4. `git push origin master`
+4. Corrigir possíveis conflitos durante o merge
+5. `git add .`
+6. `git commit -m "Mensagem"`
+7. `git push origin master`
 
 ### Fechando uma issue através do commit
 
